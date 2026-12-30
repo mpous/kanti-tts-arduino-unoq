@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Say It Out Loud</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>🗣️ Say It Out Loud</h1>
+      <p class="intro">Type some English text and the UNO Q speaks it through its USB speaker. Everything runs on the board, offline.</p>
+
+      <textarea id="text-input" rows="5" maxlength="1024" placeholder="Hello! I am an Arduino UNO Q and I can talk."></textarea>
+      <div class="row">
+        <span id="char-count">0 / 1024</span>
+        <span class="hint">Ctrl + Enter to speak</span>
+      </div>
+
+      <div class="row buttons">
+        <button id="speak-btn">Speak</button>
+        <button id="stop-btn" class="secondary">Stop</button>
+      </div>
+
+      <div class="controls">
+        <label for="volume">Volume <span id="volume-value">100</span></label>
+        <input id="volume" type="range" min="0" max="100" step="5" value="100" />
+        <label class="check"><input id="boost" type="checkbox" checked /> Boost loudness</label>
+      </div>
+
+      <p id="status" class="status idle">Connecting…</p>
+    </main>
+    <script src="libs/socket.io.min.js"></script>
+    <script src="libs/arduino.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

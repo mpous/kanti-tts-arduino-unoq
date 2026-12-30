@@ -1,0 +1,8 @@
+# Metadata in the format of the official bricks (app-bricks-py), kept for a future upstream contribution.
+# App Lab does not read this file for app-local bricks.
+id: kantiai:tiny_tts
+name: Tiny Text-to-Speech (Kanti Tiny)
+author: mpous
+description: Offline English text-to-speech on the CPU, powered by Kanti Tiny (24 kHz, 254 KB voice)
+category: audio
+supported_boards: ["unoq", "ventunoq"]
