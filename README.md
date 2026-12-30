@@ -1,4 +1,6 @@
-# Say It Out Loud 🗣️
+# Say It Out Loud
+
+![Say It Out Loud cover: a text box that says "Hello from the Arduino UNO Q." above a waveform of the spoken audio, with the Edge Impulse and Arduino logos](docs/say-it-loud-cover.png)
 
 An Arduino App Lab app for the **Arduino UNO Q**: type text in a web page, and the board speaks it out loud through a USB speaker. Everything runs on the board, offline.
 

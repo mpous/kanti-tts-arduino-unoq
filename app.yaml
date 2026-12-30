@@ -1,6 +1,5 @@
 name: Say It Out Loud
 description: "Type text in the browser and the UNO Q speaks it out loud through a USB speaker, fully offline"
-icon: 🗣️
 
 bricks:
   - arduino:web_ui

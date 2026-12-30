@@ -177,12 +177,12 @@ def test_cancel_stops_quickly():
 def test_unspeakable_text():
     tts, _ = make_tts()
     with pytest.raises(TinyTTSError):
-        tts.speak("🙂🙂🙂")
+        tts.speak("###")
     errors, idle = [], threading.Event()
     tts.on_error(lambda s, e: errors.append(s))
     tts.on_idle(idle.set)
-    tts.speak("🙂🙂🙂\nHello.", block=False)
-    assert idle.wait(10) and errors == ["🙂🙂🙂"]
+    tts.speak("###\nHello.", block=False)
+    assert idle.wait(10) and errors == ["###"]
 
 
 def test_volume_validation():

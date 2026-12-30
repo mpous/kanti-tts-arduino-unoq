@@ -39,7 +39,7 @@ Add `kanti-tts==1.0.1` to `python/requirements.txt`, and copy the `tiny_tts/` fo
 | `boost` | When `True`, each spoken sentence is normalized to −1 dBFS (gain is capped at 8×). The software volume can only lower the level, so this is how you get the loudest voice |
 | `on_sentence(cb(text))` | Called when each sentence starts playing |
 | `on_idle(cb())` | Called when all speech has been played or cancelled |
-| `on_error(cb(text, exc))` | Called when a queued sentence can't be spoken (for example, emoji only) |
+| `on_error(cb(text, exc))` | Called when a queued sentence can't be spoken (for example, only symbols such as `###`) |
 | `sample_rate` | `24000`, the rate of the synthesize_* output |
 
 Errors raise `TinyTTSError`. A busy instance or a full queue raises `TinyTTSBusyError`.
