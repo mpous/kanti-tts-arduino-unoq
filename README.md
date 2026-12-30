@@ -1,4 +1,4 @@
-# Say It Out Loud
+# Kanti TTS on Arduino UNO Q custom brick
 
 ![Say It Out Loud cover: a text box that says "Hello from the Arduino UNO Q." above a waveform of the spoken audio, with the Edge Impulse and Arduino logos](docs/say-it-loud-cover.png)
 
